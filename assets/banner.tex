@@ -1,0 +1,27 @@
+% Banner for the Hart-Labs organization profile.
+% Build: pdflatex banner.tex && pdftocairo -svg banner.pdf banner.svg
+\documentclass[border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{tikz}
+\definecolor{umdred}{HTML}{E21833}
+\definecolor{umdgold}{HTML}{FFD200}
+\definecolor{paper}{HTML}{FDFCF8}
+\definecolor{edge}{HTML}{D0D0CC}
+\colorlet{mute}{black!62}
+\begin{document}
+\begin{tikzpicture}
+\node[fill=paper, draw=edge, line width=0.5pt, rounded corners=3pt,
+      inner xsep=14pt, inner ysep=14pt, text=black] {%
+\begin{minipage}{5.0in}\centering
+{\fontsize{30}{34}\selectfont\textsc{\textls[60]{The Hart Lab}}}\\[7pt]
+{\color{umdred}\rule{2.05in}{0.9pt}}\hspace{5pt}%
+\raisebox{-1.6pt}{\color{umdgold}\rule{4.2pt}{4.2pt}}\hspace{5pt}%
+{\color{umdred}\rule{2.05in}{0.9pt}}\\[9pt]
+{\fontsize{11.5}{15}\selectfont Department of Psychology\enspace\textperiodcentered\enspace University of Maryland, College Park}\\[5pt]
+{\fontsize{10.5}{13}\selectfont\color{mute}\textsc{Principal Investigator:}\enspace{\color{black}Evan Hart}}
+\end{minipage}};
+\end{tikzpicture}
+\end{document}
